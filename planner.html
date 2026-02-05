@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homework Planner</title>
+  <link rel="stylesheet" href="planner.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <div class="hero-overlay">
+      <h1>Homework Planner</h1>
+      <p>Plan and track your homework for 2026 and beyond!</p>
+      <a href="index.html" class="btn btn-outline">Home</a>
+      <a href="contact.html" class="btn btn-outline">Contact</a>
+    </div>
+  </header>
+
+  <!-- ADD TASK SECTION -->
+  <section class="planner-section">
+    <h2>Add New Homework</h2>
+    <div class="task-form">
+
+      <div class="input-group">
+        <input type="text" id="taskTitle" placeholder="Enter Homework Title">
+        <small id="titleError" class="error-message"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="date" id="taskDate" min="2026-01-01">
+        <small id="dateError" class="error-message"></small>
+      </div>
+
+      <button id="addTask" class="btn">Add Task</button>
+    </div>
+
+    <ul id="taskList">
+      <!-- Dynamic tasks appear here -->
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
